@@ -36,7 +36,7 @@ def load_nlp_resources():
             print(f"NLTK data package {pkg_id} downloaded.")
 
     # spaCy model download/load
-    NLP_MODEL = "en_core_web_lg" # Using a larger model for better vectors
+    NLP_MODEL = "en_core_web_sm" # Using a smaller model for faster loading
     try:
         nlp = spacy.load(NLP_MODEL)
     except OSError:

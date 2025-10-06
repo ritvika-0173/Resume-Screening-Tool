@@ -1,0 +1,11 @@
+Resume,Match Score,Similarity Score,Skill Match %,Key Strengths,Missing Skills,Experience (Years),Top Keywords,Feedback,Analysis_Date,Job_Description_Preview
+resume_alice_strong.pdf,69.68186,96.86694,6.25,unit integration test,"talented python developer, backend apis service, team knowledge, django, code quality, code versioning tool, test, inc u tech solution inc, sql query, relational database",3,"python, database, using, developer, development",Limited match. Only 1 relevant skills found. Significant gaps in 15 areas.,2025-08-09T18:18:33.590788,"Job Title: Python Developer
+
+Location: Remote
+
+Company: Tech Solutions Inc.
+
+About Us:
+Tech Solution..."
+resume_bob_average.pdf,67.01998,95.742836,0.0,-,"talented python developer, backend apis service, django, team knowledge, code quality, code versioning tool, unit integration test, test, inc u tech solution inc, sql query",2,"basic, python, developer, builder, email",Limited match. Only 0 relevant skills found. Significant gaps in 16 areas.,,
+resume_charlie_weak.pdf,61.182472,87.403534,0.0,-,"talented python developer, backend apis service, django, team knowledge, code quality, code versioning tool, unit integration test, test, inc u tech solution inc, sql query",Not specified,"design, graphic, marketing, visual, basic",Limited match. Only 0 relevant skills found. Significant gaps in 16 areas.,,
